@@ -10,12 +10,14 @@ const nunito = Nunito({
   weight: ["400", "500", "600", "700", "800"],
 });
 
+const basePath = process.env.BASE_PATH || "";
+
 export const metadata: Metadata = {
   title: "CodeSprouts - Coding for Kids",
   description: "Community coding clubs and classes for children aged 6-16. Learn to code with fun and creativity!",
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: `${basePath}/favicon.ico`,
+    apple: `${basePath}/apple-touch-icon.png`,
   },
 };
 
